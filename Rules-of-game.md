@@ -1,0 +1,1 @@
+# Welcome to Rules of the game Page!
