@@ -8,4 +8,4 @@ Welcome to the Survive wiki!
 * [Command](https://github.com/1P-Studio-Offical/Survive/wiki/Command)
 * Chunk,block and entity
 * Basic Algorithm
-* Rules of the game
+* [Rules of the game](https://github.com/1P-Studio-Offical/Survive/wiki/Rules-of-game)
