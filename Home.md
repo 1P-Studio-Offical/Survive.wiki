@@ -5,7 +5,7 @@ Welcome to the Survive wiki!
 ### The game,started on 2020/8/26,created by 1P Studio,is only contributed by only 1 person before publish it on Github
 ### The Survive Wiki will contain all elements of the game,and the algorithm behind them.
 ## 2.Contents
-* Commands
+* [Command](https://github.com/1P-Studio-Offical/Survive/wiki/Command)
 * Chunk,block and entity
 * Basic Algorithm
 * Rules of the game
