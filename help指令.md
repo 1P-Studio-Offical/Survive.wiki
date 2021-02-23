@@ -9,4 +9,4 @@
 ## 需要注意的是，它并不像/open指令一样是改变活动窗口的名称（在开启期间无法继续主界面的操作，直到退出）,只是单纯的清屏并输出
 ## 2.所有的页面文字都储存在language_help数组里
 ## 
-## 回到上一级界面：
+## 回到上一级界面：[命令](https://github.com/1P-Studio-Offical/Survive/wiki/help%E6%8C%87%E4%BB%A4)
