@@ -1,4 +1,4 @@
-Welcome to the Survive wiki!
+# Welcome to the Survive wiki!
 # This Wiki is mainly about the game's elements and how they work
 ## 1. Introduction
 ### This is a small sandbox game based on C++11.
