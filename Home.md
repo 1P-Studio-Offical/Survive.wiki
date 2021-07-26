@@ -1,11 +1,5 @@
-# Welcome to the Survive wiki!
-# This Wiki is mainly about the game's elements and how they work
-## 1. Introduction
-### This is a small sandbox game based on C++11.
-### The game,started on 2020/8/26,created by 1P Studio,is only contributed by only 1 person before publish it on Github
-### The Survive Wiki will contain all elements of the game,and the algorithm behind them.
-## 2.Contents
-* [Command](https://github.com/1P-Studio-Offical/Survive/wiki/Command)
-* Chunk,block and entity
-* Basic Algorithm
-* [Rules of the game](https://github.com/1P-Studio-Offical/Survive/wiki/Rules-of-game)
+You can see the whole Wiki on this page
+It is shown on a community in China,not good but it supports C++ projects.
+Please make sure you can understand Chinese,or you can't read any articles.
+如果你可以看懂这段话，就去看Wiki吧。
+[Survive Wiki](https://code.xueersi.com/home/project/detail?lang=code&pid=18357289&version=cpp&form=cpp&langType=cpp)
